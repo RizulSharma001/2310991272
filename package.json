@@ -1,0 +1,22 @@
+{
+  "name": "vehicle-maintenance-scheduler",
+  "version": "1.0.0",
+  "description": "Microservice to optimally schedule vehicle maintenance tasks using knapsack optimization",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "vehicle",
+    "maintenance",
+    "scheduler",
+    "knapsack"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.16.0",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0"
+  }
+}
